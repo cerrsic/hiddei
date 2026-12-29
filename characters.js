@@ -52,7 +52,7 @@ export const GIRLS = [
   make('girl-yuki', 'Yuki', 'girl', 'bob', 'jumpsuit', { skin: 'porcelain', hair: 'ink', outfit: 'teal', accent: '#ffd166' }),
   make('girl-priya', 'Priya', 'girl', 'braids', 'dress', { skin: 'honey', hair: 'ink', outfit: 'coral', accent: '#f2c14e' }),
   make('girl-ines', 'Ines', 'girl', 'ponytail', 'skirt', { skin: 'sand', hair: 'chestnut', outfit: 'coral', accent: '#7be0ad' }),
-  make('girl-kaia', 'Kaia', 'girl', 'long', 'tunic', { skin: 'porcelain', hair: 'sun' in { sun: 1 } ? 'chestnut' : 'chestnut', outfit: 'midnight', accent: '#ffb26b' }),
+  make('girl-kaia', 'Kaia', 'girl', 'long', 'tunic', { skin: 'porcelain', hair: 'chestnut', outfit: 'midnight', accent: '#ffb26b' }),
   make('girl-mila', 'Mila', 'girl', 'bun', 'dress', { skin: 'porcelain', hair: 'chestnut', outfit: 'teal', accent: '#ff8fab' }),
   make('girl-noor', 'Noor', 'girl', 'long', 'dress', { skin: 'cocoa', hair: 'ink', outfit: 'midnight', accent: '#c4a2ff' }),
   make('girl-rina', 'Rina', 'girl', 'bun', 'jumpsuit', { skin: 'sand', hair: 'ink', outfit: 'coral', accent: '#7cc6fe' }),
