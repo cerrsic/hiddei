@@ -47,7 +47,7 @@ test('palettes have a free entry and valid hex colors', () => {
 
 test('GET /api/characters returns 15 girls and 15 boys', async () => {
   const server = createServer();
-  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  await new Promise((resolve) => server.listen(0, '0.0.0.0', resolve));
   const { port } = server.address();
   try {
     const res = await fetch(`http://127.0.0.1:${port}/api/characters`);
