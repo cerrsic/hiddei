@@ -1,0 +1,15 @@
+{
+  "name": "hiddei",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "hiddei — a 4D game of people running from a big scary monster and collecting coins to customize characters",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node --check server.js && node --check characters.js && node --check public/app.js && node --check public/game.js && node --check public/sprite.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
